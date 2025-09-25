@@ -231,7 +231,7 @@ export default function Home() {
 
       <main className="max-w-6xl mx-auto px-4 py-6">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <Column status="backlog" title="Backlog" />
+          <Column status="backlog" title="TO DO" />
           <Column status="doing" title="Doing" />
           <Column status="done" title="Done" />
         </div>
